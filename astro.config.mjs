@@ -80,7 +80,7 @@ export default defineConfig({
             { label: "Overview", link: "/example/example/" },
             { label: "Setup", link: "/example/setup/" },
             { label: "Example app", link: "/example/example-app/" },
-            { label: "Using MicroGUI", link: "/example/microgui" },
+            { label: "Using UI Controls", link: "/example/ui-controls" },
             { label: "Using C++", link: "/example/using-cpp" },
           ],
         },
