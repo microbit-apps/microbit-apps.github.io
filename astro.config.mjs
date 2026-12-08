@@ -88,6 +88,7 @@ export default defineConfig({
         {
           label: "Resources",
           items: [
+            { label: "Presentations", link: "/resources/presentations/" },
             { label: "Display shield UI", link: "/resources/display-shield-ui" },
             { label: "Troubleshooting", link: "/resources/troubleshooting/" },
             { label: "FAQ", link: "/resources/faq/" },
